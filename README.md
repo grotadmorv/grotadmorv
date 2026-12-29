@@ -1,37 +1,30 @@
-# Hi, I'm Sahra
-
-Senior Software Engineer at [Smalk.ai](https://smalk.ai), in Paris.
-
-- **Main class:** backend, 8+ years played
-- **Core build:** DDD, TDD, microservices, REST, gRPC, chaos engineering
-- **Latest unlocks:** RAG, embeddings, semantic search, harness, tool calling, prompt caching
-
-
-## Building
-
-### [Gremlyn](https://github.com/gremlyn-ai/gremlyn): chaos testing for AI agents
-
-Your agent trusts whatever its tools hand back. Gremlyn sits between an agent and its MCP server, breaks one tool call at a time (timeouts, corrupted results, injected instructions) and scores how the agent copes.
-
-Written in Go, MIT licensed. Gremlyn runs on your machine, as a CLI, a Claude Code plugin or a GitHub Action.
-
-## Also
-
-- [WOWRN](https://github.com/grotadmorv/WOWRN): a World of Warcraft addon that ranks gear instantly, in Lua
-- [CodeLyokoVR](https://github.com/grotadmorv/CodeLyokoVR): Code Lyoko in VR, with A-Frame
-
-## Working with
-
-| | |
-|---|---|
-| **AI agents** | Agent harness, Hermes, LangChain, tool calling, MCP servers, evals |
-| **RAG** | Embeddings, semantic search, reranking, Pinecone, Qdrant |
-| **Backend** | Python, Django / DRF, FastAPI, Go, PHP, Node.js |
-| **Architecture** | Distributed systems, microservices, DDD, multi-tenancy, access control |
-| **Infra & data** | Docker, Kubernetes, CI/CD, Grafana, PostgreSQL, Redis, RabbitMQ, Celery |
-
-## Elsewhere
-
-[Articles](https://sahravadrot.com/articles) · [About me](https://sahravadrot.com/about) · [LinkedIn](https://www.linkedin.com/in/sahra-vadrot/) · [X](https://x.com/sahrahub)
-
-I speak French, English and Spanish.
+<p>
+<a href="https://sahravadrot.com"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" alt="Sahra Vadrot, Senior Software Engineer at Smalk.ai. A red dragon drawn in ASCII characters flies across a black screen." width="100%" align="top"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/hi-phone.svg"><img src="assets/hi.svg" alt="Hi, I'm Sahra" width="100%" align="top"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/build-phone.svg"><img src="assets/build.svg" alt="Main class: backend, 8+ years played. Core build: DDD, TDD, microservices, REST, gRPC, asynchronous protocols, chaos engineering. Latest unlocks: embeddings, semantic search, harness, tool calling, prompt caching." width="100%" align="top"></picture>
+<a href="https://github.com/gremlyn-ai/gremlyn"><picture><source media="(max-width: 600px)" srcset="assets/gremlyn-phone.svg"><img src="assets/gremlyn.svg" alt="Projects. Gremlyn, chaos testing for AI agents. Animation: Gremlyn sits between an agent and its tools and breaks one call at a time with a timeout, a corrupted result or an injected instruction." width="100%" align="top"></picture></a>
+<a href="https://github.com/gremlyn-ai/gremlyn"><picture><source media="(max-width: 600px)" srcset="assets/gremlyn-text-phone.svg"><img src="assets/gremlyn-text.svg" alt="Gremlyn: chaos testing for AI agents. Your agent trusts whatever its tools hand back. Gremlyn sits between an agent and its MCP server, breaks one tool call at a time (timeouts, corrupted results, injected instructions) and scores how the agent copes. Written in Go, MIT licensed. It runs on your machine, as a CLI, a Claude Code plugin or a GitHub Action." width="100%" align="top"></picture></a>
+<a href="https://github.com/gremlyn-ai/gremlyn"><picture><source media="(max-width: 600px)" srcset="assets/gremlyn-repo-phone.svg"><img src="assets/gremlyn-repo.svg" alt="Gremlyn on GitHub" width="100%" align="top"></picture></a>
+<a href="https://github.com/hashgraph-online/awesome-ai-plugins"><picture><source media="(max-width: 600px)" srcset="assets/gremlyn-listed-phone.svg"><img src="assets/gremlyn-listed.svg" alt="Listed in Awesome AI Plugins" width="100%" align="top"></picture></a>
+<a href="https://github.com/grotadmorv/WOWRN"><picture><source media="(max-width: 600px)" srcset="assets/wowrn-phone.svg"><img src="assets/wowrn.svg" alt="WOWRN, is it worth being worn? Animation: the gear tiers S, A, B and C, with a square moving from one to the next." width="100%" align="top"></picture></a>
+<a href="https://github.com/grotadmorv/WOWRN"><picture><source media="(max-width: 600px)" srcset="assets/wowrn-text-phone.svg"><img src="assets/wowrn-text.svg" alt="WOWRN: a World of Warcraft addon that shows whether an item is Best-in-Slot when you hover over it, with a catalogue you can browse in game. Lua in the game, Python to collect the data." width="100%" align="top"></picture></a>
+<a href="https://github.com/grotadmorv/WOWRN"><picture><source media="(max-width: 600px)" srcset="assets/wowrn-repo-phone.svg"><img src="assets/wowrn-repo.svg" alt="WOWRN on GitHub" width="100%" align="top"></picture></a>
+<a href="https://www.curseforge.com/wow/addons/wowrn"><picture><source media="(max-width: 600px)" srcset="assets/wowrn-curseforge-phone.svg"><img src="assets/wowrn-curseforge.svg" alt="Available on CurseForge" width="100%" align="top"></picture></a>
+<a href="https://github.com/grotadmorv/CodeLyokoVR"><picture><source media="(max-width: 600px)" srcset="assets/codelyoko-phone.svg"><img src="assets/codelyoko.svg" alt="CodeLyokoVR: Code Lyoko in VR, with A-Frame." width="100%" align="top"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/skills-phone.svg"><img src="assets/skills.svg" alt="Skills. AI agents: Agent harness, prompt caching, prompt tooling, tool calling, Hermes, LangChain, MCP servers, evals. RAG: Embeddings, semantic search, reranking, Pinecone, Qdrant. Backend: Python, Django / DRF, FastAPI, Flask, SQLAlchemy, Go, PHP, Node.js. Architecture: Distributed systems, microservices, DDD, multi-tenancy, OAuth, access control, performance. Infra &amp; data: Docker, Kubernetes, AWS, Ansible, CI/CD, Grafana, PostgreSQL, TimescaleDB, MongoDB, Redis, RabbitMQ, Celery. Frontend: TypeScript, React, Vue, automated testing." width="100%" align="top"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/articles-phone.svg"><img src="assets/articles.svg" alt="Articles" width="100%" align="top"></picture>
+<a href="https://sahravadrot.com/articles/i-trained-a-tokenizer-on-my-own-blog"><picture><source media="(max-width: 600px)" srcset="assets/article-i-blog-phone.svg"><img src="assets/article-i-blog.svg" alt="I Trained a Tokenizer on My Own Blog" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/welcome-to-the-tech-mercato-are-you-drafted"><picture><source media="(max-width: 600px)" srcset="assets/article-welcome-drafted-phone.svg"><img src="assets/article-welcome-drafted.svg" alt="Welcome to the Tech Mercato. Are You Drafted?" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/systems-thinking-the-skill-ai-cant-replace"><picture><source media="(max-width: 600px)" srcset="assets/article-systems-replace-phone.svg"><img src="assets/article-systems-replace.svg" alt="Systems Thinking: The Engineering Skill AI Can't Replace" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/hall-of-shame-being-a-tech-girl"><picture><source media="(max-width: 600px)" srcset="assets/article-hall-girl-phone.svg"><img src="assets/article-hall-girl.svg" alt="Being a woman in tech: Hall of Shame Career" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/canonical-hiring-process"><picture><source media="(max-width: 600px)" srcset="assets/article-canonical-process-phone.svg"><img src="assets/article-canonical-process.svg" alt="Canonical Hiring Process: How to speedrun a high level of frustration" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/my-first-wow-addon"><picture><source media="(max-width: 600px)" srcset="assets/article-my-addon-phone.svg"><img src="assets/article-my-addon.svg" alt="My First WoW Addon: BiS items on hover and catalogue" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/articles/what-no-one-tells-you-about-moving-to-southern-spain"><picture><source media="(max-width: 600px)" srcset="assets/article-what-spain-phone.svg"><img src="assets/article-what-spain.svg" alt="What No One Tells You About Moving to Southern Spain" width="100%" align="top"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/elsewhere-phone.svg"><img src="assets/elsewhere.svg" alt="Elsewhere" width="100%" align="top"></picture>
+<a href="https://sahravadrot.com"><picture><source media="(max-width: 600px)" srcset="assets/website-phone.svg"><img src="assets/website.svg" alt="Website" width="100%" align="top"></picture></a>
+<a href="https://sahravadrot.com/about"><picture><source media="(max-width: 600px)" srcset="assets/about-phone.svg"><img src="assets/about.svg" alt="About me" width="100%" align="top"></picture></a>
+<a href="https://www.linkedin.com/in/sahra-vadrot/"><picture><source media="(max-width: 600px)" srcset="assets/linkedin-phone.svg"><img src="assets/linkedin.svg" alt="LinkedIn" width="100%" align="top"></picture></a>
+<a href="https://x.com/sahrahub"><picture><source media="(max-width: 600px)" srcset="assets/x-phone.svg"><img src="assets/x.svg" alt="X" width="100%" align="top"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="assets/languages-phone.svg"><img src="assets/languages.svg" alt="I speak French, English and Spanish." width="100%" align="top"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/cat-phone.svg"><img src="assets/cat.svg" alt="A cat drawn in ASCII characters looks around from its box, hides inside, then comes back up." width="100%" align="top"></picture>
+</p>
